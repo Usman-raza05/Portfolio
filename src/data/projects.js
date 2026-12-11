@@ -137,6 +137,12 @@ export const projects = [
     technologies: ['Arduino Uno', 'IoT', 'Machine Learning basics'], period: 'Oct 2026', status: 'Workshop project',
     liveUrl: null, repositoryUrl: null, ...img('arduino-motion', 1),
   },
+{
+    id: 'email-otp', title: 'Email OTP Verification System', category: 'Full Stack Development', projectType: 'web', featured: false,
+    shortDescription: 'A full-stack email OTP verification system with secure OTP generation, email delivery, expiration, resend cooldown and verification attempt limits.',
+    technologies: ['React.js', 'Vite', 'Node.js', 'Express.js', 'MongoDB Atlas', 'Nodemailer', 'bcrypt'], period: 'Dec 2026', status: 'Live',
+    liveUrl: null, repositoryUrl: null, ...img('otp-verification', 1),
+  },
   // {
   //   id: 'mychat', title: 'MyChat', category: 'Mobile Application', projectType: 'mobile', device: 'phone', featured: true,
   //   shortDescription: 'A realtime one-to-one Android chat app built with React Native CLI and Supabase, with push notifications through Firebase Cloud Messaging.',
